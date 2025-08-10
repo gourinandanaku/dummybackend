@@ -1,0 +1,17 @@
+[
+  {
+    "email": "admin@example.com",
+    "passwordHash": "$2a$10$fduZGEsBSHmaaP4OJ7ZEhuCNUMMP589FAjpyEWflyteCki7TIUsFa",  
+    "role": "admin"
+  },
+  {
+    "email": "user@example.com",
+    "passwordHash": "$2a$10$J6kWIIxung/cPr4XQvdqDePp3t3zZnQiuBza3bf/UNT5J634kLkW.",  
+    "role": "user"
+  },
+  {
+    "email": "gouri@gmail.com",
+    "passwordHash": "$2a$10$mFVG9A3NEmukMMGKd3KqpObVtMqVWas6u8SWiTN.98PayzAW48FWe",
+    "role": "user"
+  }
+]
